@@ -1,0 +1,191 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "f42ed54c-2c29-43d5-a4f3-52c83d18e667")
+	(paper "A4")
+	(title_block
+		(title "Laser Control Board")
+		(date "2026-12-03")
+		(rev "V1")
+	)
+	(lib_symbols)
+	(sheet
+		(at 129.54 52.07)
+		(size 29.21 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0bf3db6e-ed0a-4b40-af83-1211c7154831")
+		(property "Sheetname" "Connectors"
+			(at 129.54 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "3.kicad_sch"
+			(at 129.54 75.5146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Control Board"
+				(path "/f42ed54c-2c29-43d5-a4f3-52c83d18e667"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 95.25 52.07)
+		(size 29.21 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "41a6109b-3532-42e4-adcc-f14cb67c386d")
+		(property "Sheetname" "MCU"
+			(at 95.25 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "1.kicad_sch"
+			(at 95.25 75.5146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Control Board"
+				(path "/f42ed54c-2c29-43d5-a4f3-52c83d18e667"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 59.69 52.07)
+		(size 27.94 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7ab9614e-3590-47aa-988a-35ec6d9f8507")
+		(property "Sheetname" "Power"
+			(at 59.69 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 59.69 75.5146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Control Board"
+				(path "/f42ed54c-2c29-43d5-a4f3-52c83d18e667"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163.83 52.07)
+		(size 30.48 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "afa018d6-ead8-4c2d-9492-8fceb4d2eaa9")
+		(property "Sheetname" "Optocoupler"
+			(at 163.83 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "4.kicad_sch"
+			(at 163.83 75.5146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Control Board"
+				(path "/f42ed54c-2c29-43d5-a4f3-52c83d18e667"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
