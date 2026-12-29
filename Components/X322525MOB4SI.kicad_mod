@@ -1,0 +1,235 @@
+(footprint "X322525MOB4SI"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "X322525MOB4SI-2")
+	(tags "Crystal or Oscillator")
+	(property "Reference" "Y**"
+		(at -0.2 0 0)
+		(layer "F.SilkS")
+		(uuid "26effe3c-91e2-499f-8260-ed9a0e6a6f54")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "X322525MOB4SI"
+		(at -0.2 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "73aca9ee-8764-418f-a74e-537a3fb0cd64")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00e241a2-00ff-4cde-a4c4-2a02d34f7b55")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80bc2a42-f910-49f6-87e1-1e4136db0a48")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.2 0.6)
+		(end -2.2 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "385e2337-6959-4def-85ed-57e2696fbf5a")
+	)
+	(fp_line
+		(start -2.1 0.6)
+		(end -2.1 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5398339a-e89f-4150-acfb-a2c489c19a29")
+	)
+	(fp_arc
+		(start -2.2 0.6)
+		(mid -2.15 0.55)
+		(end -2.1 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f3c8941-a98c-43cd-9a7b-f87055db3ca2")
+	)
+	(fp_arc
+		(start -2.1 0.6)
+		(mid -2.15 0.65)
+		(end -2.2 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9950baa8-6fa9-442d-b91a-324667242b38")
+	)
+	(fp_line
+		(start -2.2 -1.7)
+		(end 2 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "07ff96c0-1fd6-47c5-a24f-777597a262e3")
+	)
+	(fp_line
+		(start -2.2 1.7)
+		(end -2.2 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "149c18f0-2f97-4a3e-b9c1-07ccecfc67b4")
+	)
+	(fp_line
+		(start 2 -1.7)
+		(end 2.2 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e2953519-b88d-4057-9c36-7ebbc2e94037")
+	)
+	(fp_line
+		(start 2.2 -1.7)
+		(end 2.2 1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "67509e56-8137-4155-bc8c-48e70c9e0141")
+	)
+	(fp_line
+		(start 2.2 1.7)
+		(end -2.2 1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "26bd21d0-3bbf-49a1-9ab3-755b1d558b13")
+	)
+	(fp_line
+		(start -1.6 -1.25)
+		(end 1.6 -1.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b3b9e84e-7c9a-47cf-9224-581768c27f80")
+	)
+	(fp_line
+		(start -1.6 1.25)
+		(end -1.6 -1.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5379177c-d922-4929-8255-62b443739100")
+	)
+	(fp_line
+		(start 1.6 -1.25)
+		(end 1.6 1.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0f1b87f8-c586-4a92-994d-f7305f342375")
+	)
+	(fp_line
+		(start 1.6 1.25)
+		(end -1.6 1.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "37ea5307-b8dd-493e-a344-d9e1033eb98c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.2 0 0)
+		(layer "F.Fab")
+		(uuid "19c4ffbd-384d-44a0-bdb1-1a6b08643695")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.1 0.85 90)
+		(size 1.2 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "14b9db2f-3bf2-48fb-8175-384b865476dd")
+	)
+	(pad "2" smd rect
+		(at 1.1 0.85 90)
+		(size 1.2 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dbbeec1a-cf4a-44d0-a306-cdd879324b51")
+	)
+	(pad "3" smd rect
+		(at 1.1 -0.85 90)
+		(size 1.2 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f6b1ffd5-d93f-4b7c-a75f-1e2634d14393")
+	)
+	(pad "4" smd rect
+		(at -1.1 -0.85 90)
+		(size 1.2 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fbab7758-3ceb-4baa-a097-c917ebae8181")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Component Library/Crystal_OSC.pretty/X322525MOB4SI.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 180 0)
+		)
+	)
+)
